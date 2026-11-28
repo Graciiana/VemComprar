@@ -1,0 +1,8 @@
+# variaveis de ambiente
+.env
+.venv
+
+# python
+__init__
+__pycache__/
+*.py[cod]
